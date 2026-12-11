@@ -1,0 +1,20 @@
+#Python virtual environment
+.venv/
+
+#Python cache
+__pycache__/
+*.pyc   
+
+#Environment variables and sectet keys
+.env
+
+#Generated reports
+reports/*.json
+reports/*.html
+
+#Vs Code settings
+.vscode/
+
+#OS-Generated files
+.DS_Store
+Thumbs.db
